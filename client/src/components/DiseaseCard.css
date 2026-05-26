@@ -1,0 +1,89 @@
+.disease-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+
+.disease-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  text-decoration: none;
+}
+
+.disease-card.compact {
+  display: flex;
+  flex-direction: row;
+}
+
+.card-visual {
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.compact .card-visual {
+  height: auto;
+  min-width: 80px;
+  min-height: 100%;
+}
+
+.card-icon {
+  font-size: 40px;
+}
+
+.compact .card-icon {
+  font-size: 28px;
+}
+
+.card-body {
+  padding: 16px;
+}
+
+.compact .card-body {
+  flex: 1;
+}
+
+.card-body h3 {
+  font-size: 17px;
+  color: #264653;
+  margin-bottom: 4px;
+}
+
+.card-category {
+  font-size: 12px;
+  color: #888;
+  background: #f0f0f0;
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+
+.card-desc {
+  color: #666;
+  font-size: 13px;
+  margin: 8px 0;
+  line-height: 1.5;
+}
+
+.card-symptoms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 10px;
+}
+
+.symptom-tag {
+  font-size: 11px;
+  background: #e8f4f8;
+  color: #2a9d8f;
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+
+.symptom-tag.more {
+  background: #eee;
+  color: #999;
+}
